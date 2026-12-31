@@ -1,0 +1,12 @@
+name = "TechnoThePig - Fresh Animations (FreshTechnoThePig)"
+filename = "FreshTechnoThePig_v2.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/QloJyiJc/versions/JXcTaYrH/FreshTechnoThePig_v2.1.zip"
+hash-format = "sha512"
+hash = "65c40fce79596783bdd731d8df2ace9bf09c6486f5d9adf1617e6d56527961c10ba28937f73532d2978b4a803c42671956e1889e5d37a8326baa7756927803ef"
+
+[update.modrinth]
+mod-id = "QloJyiJc"
+version = "JXcTaYrH"

@@ -1,0 +1,12 @@
+name = "Journeymap"
+filename = "journeymap-fabric-1.21.11-6.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "901dbdf7e50605a53cb3d1232e625c445b428b08"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8325603
+project-id = 32274

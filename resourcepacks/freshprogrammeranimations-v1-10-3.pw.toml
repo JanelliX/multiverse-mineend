@@ -1,0 +1,12 @@
+name = "Programmer Art x Fresh Animations"
+filename = "FreshProgrammerAnimations_v1.10.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iDUHM8rt/versions/hO5ap9qk/FreshProgrammerAnimations_v1.10.3.zip"
+hash-format = "sha512"
+hash = "c309297b55b4a24be0c76b3443e9f628af1dee7d939ba0fca20cc8e14e6992cdfb53bc4bfea33f2d148079486421fba2cb282b5a36842b7c898114264996f700"
+
+[update.modrinth]
+mod-id = "iDUHM8rt"
+version = "hO5ap9qk"

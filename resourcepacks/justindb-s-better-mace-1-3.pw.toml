@@ -1,0 +1,12 @@
+name = "JustinDB's Better Mace"
+filename = "JustinDB's Better Mace 1.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/KR9D3bbH/versions/g7aL24wU/JustinDB%27s%20Better%20Mace%201.3.zip"
+hash-format = "sha512"
+hash = "6a97acfef45f24ede8f1eb8ce030d8d7cc869f4636f28aa795a7e5d4ffaa922d1b1500240e110d37f4af200d95d9aa05b6255b6497ed7b0eb8aa203049cd26f7"
+
+[update.modrinth]
+mod-id = "KR9D3bbH"
+version = "g7aL24wU"

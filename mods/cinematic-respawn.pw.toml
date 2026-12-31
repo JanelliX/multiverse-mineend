@@ -1,0 +1,12 @@
+name = "Cinematic Respawn"
+filename = "cinematic_respawn-1.21.11-fabric-1.4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/CFJWaa89/versions/wpOeGSRT/cinematic_respawn-1.21.11-fabric-1.4.0.jar"
+hash-format = "sha512"
+hash = "11ba1aba706f52c01af828775183f8f9aa6a5db3e0b7288cc0039ff8da5b7f5d8592fd28f6130e64920dfb915f274d784e5d986e68fb3898a37d4128c73646a9"
+
+[update.modrinth]
+mod-id = "CFJWaa89"
+version = "wpOeGSRT"

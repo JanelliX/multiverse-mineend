@@ -1,0 +1,12 @@
+name = "Spatial GUI"
+filename = "spatial-gui-1.6+1.21.11-fabric-1.6.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zLBn2IE4/versions/Frp6Ttnz/spatial-gui-1.6%2B1.21.11-fabric-1.6.jar"
+hash-format = "sha512"
+hash = "7d8a0e403e498dbc9dcb6dc2e56727c1561143ebd15110b20b5730481317b1e812a759ebd12ab1a5e7856d9025fef7dc39bf76c288af7e7a244de4bb0b39529e"
+
+[update.modrinth]
+mod-id = "zLBn2IE4"
+version = "Frp6Ttnz"

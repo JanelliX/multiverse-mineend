@@ -1,0 +1,3 @@
+version:4671
+lang:pt_br
+resourcePacks:["vanilla","file/AL_s 3D Potions 1.1.1.zip","file/Alternative Rain Sounds 1.21.9-1.21.11.zip","file/Better Lanterns v1.3.1 - 1.21.11.zip","file/Better-Leaves-9.5.zip","file/FA+All_Extensions-v1.8.zip","file/FA+Details-v2.2.zip","file/FA+Objects-v2.1.zip","file/FA+Player-v1.0.zip","file/Fresh Food 1.3.2.zip","file/Fresh Seeds 1.3.zip","file/FreshAnimations_v1.10.4.zip","file/FreshProgrammerAnimations_v1.10.3.zip","file/FreshTechnoThePig_v2.1.zip","file/FreshTextures+FA 1.0.5.zip","file/LowOnFire v26.1.zip","file/Story Mode Clouds.zip","file/Better Fresher 3D Books v1.5.zip","holdmyitems:pack_test","file/Actually 3D Stuff.zip","file/Refined Tools 2.1.1.zip","file/JustinDB\u0027s Better Mace 1.3.zip"]

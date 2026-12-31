@@ -1,0 +1,12 @@
+name = "FPSFlow"
+filename = "fpsflow-1.8.3-mc1.21.11-java21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ayg7iYUG/versions/GgpvCLoU/fpsflow-1.8.3-mc1.21.11-java21.jar"
+hash-format = "sha512"
+hash = "267716e6941e20f71b4b4da774f43826bcbe898bbd93b64ffbfd0f5455d2e65451dd4cf2a80c6999b5743a162ecec5b40479f8a86a54b5f1cfef9fa67b3390e6"
+
+[update.modrinth]
+mod-id = "ayg7iYUG"
+version = "GgpvCLoU"

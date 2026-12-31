@@ -1,0 +1,12 @@
+name = "Refined Tools"
+filename = "Refined Tools 2.1.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6l1WUegn/versions/8ZPTjV5w/Refined%20Tools%202.1.1.zip"
+hash-format = "sha512"
+hash = "408c988a515858fa70fb71ffd4af2f835269d496f477af6732a398dbd03f1ee481dd9bf7271fc308d1e1ad2f91fcfb82af2bafa27e1a8c4c6e54cad8bbf9c77d"
+
+[update.modrinth]
+mod-id = "6l1WUegn"
+version = "8ZPTjV5w"

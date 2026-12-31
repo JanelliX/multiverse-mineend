@@ -1,0 +1,13 @@
+name = "MINEEND"
+author = "Multiverse"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "18d48139bafa39c407ce567b39b2ce445cb1378c97286efcdbcd851b886c9737"
+
+[versions]
+fabric = "0.19.5"
+minecraft = "1.21.11"

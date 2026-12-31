@@ -1,0 +1,12 @@
+name = "BookPaste"
+filename = "bookpaste-2.1+1.21.11.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/pfokf5Ct/versions/WKfdr5Pr/bookpaste-2.1%2B1.21.11.jar"
+hash-format = "sha512"
+hash = "5b240e544956b878f98e554adfc52879d172f8c8351d28abe91673b2104318f8bbc951243d390d2c56495b90e195b7ad120ff6510871c5ca17efa97422194b17"
+
+[update.modrinth]
+mod-id = "pfokf5Ct"
+version = "WKfdr5Pr"

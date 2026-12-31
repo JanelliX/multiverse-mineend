@@ -1,0 +1,12 @@
+name = "Bray & Cyber's Better, Fresher 3D Books"
+filename = "Better Fresher 3D Books v1.5.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PuwwhnS7/versions/7vKykMEY/%C2%A7aBetter%20Fresher%203D%20Books%20v1.5.zip"
+hash-format = "sha512"
+hash = "f54ad453ffad7aed7295b4fc9ff1e88ca07e3851ba4426ceea6dcc6f364d696f2f334e09c86e6092e731e1dd60c49d34ad7f09b34b03f95f38a8046976e9d439"
+
+[update.modrinth]
+mod-id = "PuwwhnS7"
+version = "7vKykMEY"

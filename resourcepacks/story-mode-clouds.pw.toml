@@ -1,0 +1,12 @@
+name = "Story Mode Clouds"
+filename = "Story Mode Clouds.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/cIbVOeXJ/versions/tolo3iiJ/Story%20Mode%20Clouds.zip"
+hash-format = "sha512"
+hash = "be176916b8c14793d1304b8bc3f6113606e4593b17c6cdc9e3362e7296e4490ae993a57d44569eaf844f0544eb13af119f0b397f26eb4d760015cf5e50be9183"
+
+[update.modrinth]
+mod-id = "cIbVOeXJ"
+version = "tolo3iiJ"

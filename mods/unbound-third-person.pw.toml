@@ -1,0 +1,12 @@
+name = "Unbound Third Person"
+filename = "UnboundThirdPerson-mc1.21.11-v1.0.5-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PdTZt0rA/versions/VMV1pQSs/UnboundThirdPerson-mc1.21.11-v1.0.5-fabric.jar"
+hash-format = "sha512"
+hash = "9d83ac414fb54ff096cef3da37fd11414e12b80db3669387242d33cd18a156c42de498074982569b7d9ad5509a113ad89815650645606b42f301dd75421ebb27"
+
+[update.modrinth]
+mod-id = "PdTZt0rA"
+version = "VMV1pQSs"

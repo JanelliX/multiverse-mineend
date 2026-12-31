@@ -1,0 +1,12 @@
+name = "Fresh Textures x Fresh Animations"
+filename = "FreshTextures+FA 1.0.5.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MAHYKLnX/versions/FZF54tMA/FreshTextures%2BFA%201.0.5.zip"
+hash-format = "sha512"
+hash = "f4d89b4d1aca1753cc3133ca0d53ad8a6b0a42787b26f19745804a9b5ac71c7e0e40fc5341d75fc81a5f3969a15b1be068f84c5f3982fc5b01919852e00bdf73"
+
+[update.modrinth]
+mod-id = "MAHYKLnX"
+version = "FZF54tMA"
