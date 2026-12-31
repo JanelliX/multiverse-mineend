@@ -4,6 +4,8 @@ Os mods, texturas e shader usados no servidor MINEEND, para Minecraft **Java 1.2
 
 Os mods **MINEEND** (Animações, Qualidade Gráfica, Roupas, Skin e Tela Inicial) foram feitos pela **Multiverse** para o servidor MINEEND.
 
+Por enquanto o pacote é usado só pela equipe e traz também o **Axiom**, a ferramenta de construção. Ele sai antes do lançamento.
+
 ## Baixe o arquivo do seu launcher
 
 Clique no nome do arquivo e o download começa. Você não precisa ter conta no GitHub.

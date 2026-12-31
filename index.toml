@@ -6,6 +6,11 @@ hash = "bfdab532b0770c03d98a85d0d4e08e29689be48473a6f82e608fc1ffda7d8816"
 metafile = true
 
 [[files]]
+file = "mods/axiom.pw.toml"
+hash = "26d322001eccb1698fd405dd83848aea8125af0c93b7a8312462bcafd46fdf47"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "21e8cc1f592141a3fbc437062fb81f72a0a94af20111f07987db068a9bd35f1d"
 metafile = true

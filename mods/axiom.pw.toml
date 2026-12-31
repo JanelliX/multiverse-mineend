@@ -1,0 +1,12 @@
+name = "Axiom"
+filename = "Axiom-6.1.5-for-MC1.21.11.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/N6n5dqoA/versions/Q2kpeC5q/Axiom-6.1.5-for-MC1.21.11.jar"
+hash-format = "sha512"
+hash = "d7021a93f6f6e53abc7499f968e26a704ac02a13ee38efffff14d54eadfb935fc356a56ffdfbc5193ec8bf82c95276930b00fb30a7eb7eb7ad7560b7e17430b3"
+
+[update.modrinth]
+mod-id = "N6n5dqoA"
+version = "Q2kpeC5q"
