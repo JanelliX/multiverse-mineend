@@ -1,12 +1,12 @@
 name = "Multiverse MINEEND"
 author = "Multiverse"
-version = "1.0.0"
+version = "1.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2f90b8b90c8b3d71f1ce3dffad89dbef547576899f882916a85bc1ed93111db1"
+hash = "339fd0833d29f144dc6e630810e3a3ab066dc45f8bb834591ac7564a15555afc"
 
 [versions]
 fabric = "0.19.5"
