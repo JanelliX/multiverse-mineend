@@ -341,6 +341,16 @@ hash = "0d4250b5ce72436afac2c567c8345e42a8bbcbf5a8b5b9a5d3dc03b2af0b3635"
 metafile = true
 
 [[files]]
+file = "resourcepacks/dynamicsurroundings-r26.pw.toml"
+hash = "ec712cdea6745f7ea52127af9a41191c9df101b7673fbb5fa9f9966a5bb96b7a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/immersive-interfaces-0-8-3.pw.toml"
+hash = "37fc5f6708b0ad0f16790114b66beabfdf5687edec70c653d2b7697528dfed12"
+metafile = true
+
+[[files]]
 file = "mods/MineendAnimacoes-0.4.0.jar"
 hash = "25188c71105dada54b6635571d0baf9789fa52ad7e9e14eaec6a37f9d25c72bc"
 
@@ -452,5 +462,5 @@ preserve = true
 
 [[files]]
 file = "options.txt"
-hash = "09a307210cf46f0b8778ed95cd25cffe1c8ae5be2ef88deda5e79599d6eaec14"
+hash = "0451b45f50e5f22462f733d14fa4d963b8ff74b42aaf8aeabdeaec0d0c2e08ba"
 preserve = true

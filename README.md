@@ -1,4 +1,4 @@
-# Pacote do MINEEND
+# Multiverse MINEEND
 
 Os mods, texturas e shader usados no servidor MINEEND, para Minecraft **Java 1.21.11** com Fabric. O jogo se atualiza sozinho cada vez que abre.
 
@@ -7,7 +7,7 @@ Os mods **MINEEND** (Animações, Qualidade Gráfica, Roupas, Skin e Tela Inicia
 ## Como instalar
 
 1. Instale o [Prism Launcher](https://prismlauncher.org/download/) e entre com a sua conta.
-2. Baixe o arquivo **MINEEND.zip** na página de versões deste repositório.
+2. Baixe o arquivo **Multiverse-MINEEND.zip** na página de versões deste repositório.
 3. No Prism: **Adicionar instância → Importar** e escolha o arquivo.
 4. Clique em **Jogar**. Na primeira vez ele baixa tudo, então demora alguns minutos.
 
