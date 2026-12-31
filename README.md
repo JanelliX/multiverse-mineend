@@ -7,7 +7,7 @@ Os mods **MINEEND** (Animações, Qualidade Gráfica, Roupas, Skin e Tela Inicia
 ## Como instalar
 
 1. Instale o [Prism Launcher](https://prismlauncher.org/download/) e entre com a sua conta.
-2. Baixe o arquivo **Multiverse-MINEEND.zip** na página de versões deste repositório.
+2. Baixe o arquivo [**Multiverse-MINEEND.zip**](https://github.com/JanelliX/multiverse-mineend/raw/main/Multiverse-MINEEND.zip). Não precisa extrair.
 3. No Prism: **Adicionar instância → Importar** e escolha o arquivo.
 4. Clique em **Jogar**. Na primeira vez ele baixa tudo, então demora alguns minutos.
 
